@@ -13,7 +13,8 @@ For a equirectangular  360 2D video use...
 `mkvmerge --webm --output new360video.webm --projection-type 0:1 --projection-private 0:0x000000000x000000000x000000000x000000000x00000000 --stereo-mode 0:mono flattened360video:webm`
 
 For a equirectangular 180 3D video use...
-mkvmerge --webm --output new180video.webm  --projection-type 0:1 --projection-private 0:0x000000000x000000000x000000000x3fffffff0x3fffffff  --stereo-mode 0:side_by_side_left_first input_file.webm
+
+`mkvmerge --webm --output new180video.webm  --projection-type 0:1 --projection-private 0:0x000000000x000000000x000000000x3fffffff0x3fffffff  --stereo-mode 0:side_by_side_left_first input_file.webm`
 
 For a VR180 (i.e. fisheye 3D) video
 
