@@ -1,6 +1,6 @@
 Welcome to the spatial-media wiki!
 
-Nothing much to put here expect I occasionally get asked about webm and spatial metadata..
+Nothing much to put here except I occasionally get asked about webm and spatial metadata..
 This tool will not work with webm, you can use mkvmerge from the mkvtoolnix
 https://mkvtoolnix.download
 
